@@ -4,7 +4,7 @@
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --color-primary: #024420;
   --color-primary-light: #035a2b;
-  --color-accent: #eba00a;
+  --color-accent: #e89f0b;
   --color-accent-light: #f5b71e;
   --color-muted: #eef3ef;
   --color-bg-alt: #fafaf7;
@@ -209,9 +209,9 @@
   }
 }
 
-.animate-float {
+/* .animate-float {
   animation: float 3s ease-in-out infinite;
-}
+} */
 
 @keyframes float-delayed {
   0%,
@@ -223,9 +223,9 @@
   }
 }
 
-.animate-float-delayed {
+/* .animate-float-delayed {
   animation: float-delayed 3s ease-in-out 1s infinite;
-}
+} */
 
 /* Dashed connector line for How It Works */
 .dashed-connector {
