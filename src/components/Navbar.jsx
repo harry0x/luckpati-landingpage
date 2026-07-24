@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { Download, Menu, X } from "lucide-react";
+import logo from "../assets/textLogo.jpeg";
 
 const navLinks = [
   { label: "Home", href: "#home" },
@@ -17,7 +18,7 @@ export default function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(window.scrollY > 10);
+      setScrolled(window.scrollY > 20);
     };
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
@@ -38,20 +39,19 @@ export default function Navbar() {
         scrolled ? "shadow-md" : "border-b border-gray-100"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 lg:h-[72px]">
+      <div className="max-w-[1140px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between py-2 lg:py-3">
           {/* Logo */}
           <a
             href="#home"
-            className="flex items-baseline gap-1 shrink-0"
+            className="flex items-center gap-1 shrink-0"
             onClick={() => setActiveLink("#home")}
           >
-            <span className="text-xl lg:text-2xl font-bold italic text-primary tracking-tight" style={{ fontFamily: "'Georgia', 'Times New Roman', serif" }}>
-              LUCKPATI
-            </span>
-            <span className="text-base lg:text-lg font-normal text-accent" style={{ fontFamily: "'Georgia', 'Times New Roman', serif" }}>
-              MERCHANT
-            </span>
+            <img
+              src={logo}
+              alt="Luckpati Merchant"
+              className="h-10 lg:h-16 object-contain mix-blend-multiply"
+            />
           </a>
 
           {/* Desktop Nav Links */}

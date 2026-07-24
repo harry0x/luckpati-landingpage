@@ -1,5 +1,5 @@
-import { CheckCircle, TrendingUp, Users, ScanLine, Coins } from "lucide-react";
-import merchantImg from "../assets/merchant.png";
+import { CheckCircle, Users } from "lucide-react";
+import gybr from "../assets/gybr.png";
 
 const checklist = [
   "Easy onboarding",
@@ -8,34 +8,30 @@ const checklist = [
   "Real-time analytics & reports",
 ];
 
-const stats = [
-  { icon: ScanLine, label: "Total Scans", value: "325" },
-  { icon: Users, label: "New Customers", value: "128" },
-  { icon: Coins, label: "Coins Earned", value: "12,450" },
-];
-
 export default function ForMerchants() {
   return (
-    <section id="for-merchants" className="  bg-muted/60 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-end">
+    <section
+      id="for-merchants"
+      className="pt-16 lg:pt-20 bg-[#F3F3EE] overflow-hidden"
+    >
+      <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-8 items-end">
           {/* Left Content */}
-          <div className="pb-16 lg:pb-24">
+          <div className="pb-16 lg:pb-28 lg:pr-10">
             {/* Eyebrow */}
-            <span className="inline-block text-[13px] font-bold uppercase tracking-[0.2em] text-primary mb-4">
+            <span className="inline-block text-[11px] font-bold uppercase tracking-[0.15em] text-[#024420] mb-3">
               FOR MERCHANTS
             </span>
 
             {/* Heading */}
-            <h2 className="text-4xl lg:text-5xl font-extrabold text-primary leading-tight mb-4">
-              Grow Your Business
-              <br />
-              With <span className="text-accent">Luckpati</span>
+            <h2 className="text-4xl lg:text-5xl xl:text-[3.25rem] font-extrabold text-[#024420] leading-[1.1] mb-5 lg:whitespace-nowrap">
+              Grow Your Business With <br />{" "}
+              <span className="text-accent">Luckpati</span>
             </h2>
 
             {/* Subtext */}
-            <p className="text-text-body text-lg mb-8 max-w-lg leading-relaxed">
-              Join <strong className="text-primary">Luckpati Merchant</strong>{" "}
+            <p className="text-gray-600 text-[15px] mb-8 max-w-[420px] leading-relaxed font-medium">
+              Join <strong className="text-[#024420]">Luckpati Merchant</strong>{" "}
               network and increase footfall, build customer loyalty and boost
               sales.
             </p>
@@ -44,12 +40,21 @@ export default function ForMerchants() {
             <ul className="space-y-4 mb-10">
               {checklist.map((item) => (
                 <li key={item} className="flex items-center gap-3">
-                  <CheckCircle
-                    size={22}
-                    className="text-primary shrink-0"
-                    strokeWidth={2.5}
-                  />
-                  <span className="text-base font-medium text-gray-800">
+                  <div className="w-5 h-5 rounded-full border-2 border-[#024420] flex items-center justify-center shrink-0">
+                    <svg
+                      width="10"
+                      height="10"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="#024420"
+                      strokeWidth="4"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    >
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                  </div>
+                  <span className="text-[14px] font-bold text-gray-800">
                     {item}
                   </span>
                 </li>
@@ -57,73 +62,34 @@ export default function ForMerchants() {
             </ul>
 
             {/* CTA */}
-            <button className="btn-primary">
-              <Users size={18} />
+            <button className="bg-[#024420] text-white text-[13px] font-bold px-6 py-3.5 rounded-xl flex items-center gap-2 hover:bg-[#035a2b] transition-colors shadow-lg">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <line x1="19" y1="8" x2="19" y2="14"></line>
+                <line x1="22" y1="11" x2="16" y2="11"></line>
+              </svg>
               Partner With Us
             </button>
           </div>
 
-          {/* Right Content - Merchant Image + Stats Card */}
-          <div className="relative flex justify-center lg:justify-end">
-            <div className="relative w-[340px] lg:w-[420px]">
-              {/* Merchant Image */}
-              <div className="relative overflow-hidden pt-10">
-                <img
-                  src={merchantImg}
-                  alt="Smiling merchant partner wearing green apron"
-                  className="w-full h-auto object-cover object-bottom"
-                />
-              </div>
-
-              {/* Floating Stats Card */}
-              <div className="absolute top-[20%] -left-10 lg:-left-24 bg-white rounded-2xl shadow-xl p-5 w-[220px] z-10 overflow-hidden border border-gray-100">
-                <h4 className="text-[15px] font-bold text-primary mb-4">
-                  Today's Overview
-                </h4>
-                <div className="space-y-4 mb-8">
-                  {stats.map((stat) => (
-                    <div
-                      key={stat.label}
-                      className="flex items-center justify-between"
-                    >
-                      <div className="flex items-center gap-3">
-                        <div className="w-6 h-6 rounded-md bg-muted flex items-center justify-center shrink-0">
-                          <stat.icon size={14} className="text-primary" />
-                        </div>
-                        <span className="text-xs text-gray-600 font-medium">
-                          {stat.label}
-                        </span>
-                      </div>
-                      <span className="text-[15px] font-bold text-gray-900">
-                        {stat.value}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-
-                {/* Decorative Chart Graphic at bottom */}
-                <div className="absolute bottom-0 left-0 right-0 h-12 w-full text-primary">
-                  <svg
-                    viewBox="0 0 220 50"
-                    preserveAspectRatio="none"
-                    className="w-full h-full opacity-80"
-                  >
-                    <path
-                      d="M0,40 L30,30 L60,45 L100,20 L140,35 L180,10 L220,25 L220,50 L0,50 Z"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                  </svg>
-                </div>
-              </div>
-
-              {/* Floating Badge */}
-              <div className="absolute top-4 -right-4 lg:-right-6 w-12 h-12 bg-white rounded-xl shadow-lg flex items-center justify-center animate-float">
-                <TrendingUp size={22} className="text-primary" />
-              </div>
+          {/* Right Content - Image */}
+          <div className="relative flex justify-center lg:justify-end items-end h-full">
+            <div className="relative w-full max-w-[650px] lg:scale-[1.15] origin-bottom lg:-mr-12">
+              <img
+                src={gybr}
+                alt="Grow Your Business with Luckpati"
+                className="w-full h-auto object-contain drop-shadow-2xl mix-blend-multiply  rounded-lg"
+              />
             </div>
           </div>
         </div>

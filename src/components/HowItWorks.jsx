@@ -42,7 +42,7 @@ function CoinIcon() {
 export default function HowItWorks() {
   return (
     <section id="how-it-works" className="py-12 lg:py-16 bg-bg-alt">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Heading */}
         <div className="text-center mb-10 lg:mb-12">
           <h2 className="section-heading text-2xl lg:text-[2.25rem]">
@@ -57,7 +57,7 @@ export default function HowItWorks() {
         </div>
 
         {/* Steps */}
-        <div className="flex flex-col lg:flex-row items-center lg:items-start justify-center gap-4 lg:gap-0">
+        <div className="grid grid-cols-2 lg:flex lg:flex-row items-start justify-center gap-y-10 gap-x-2 lg:gap-0">
           {steps.map((step, index) => (
             <div
               key={step.number}

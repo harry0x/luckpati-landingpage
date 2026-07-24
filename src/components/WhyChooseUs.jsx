@@ -31,7 +31,7 @@ const features = [
 export default function WhyChooseUs() {
   return (
     <section id="benefits" className="py-12 lg:py-16 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Heading */}
         <div className="text-center mb-10 lg:mb-12">
           <h2 className="section-heading text-2xl lg:text-[2.25rem]">
