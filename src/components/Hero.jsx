@@ -56,7 +56,10 @@ export default function Hero() {
                     desc: "coins for amazing rewards",
                   },
                 ].map((f) => (
-                  <div key={f.title} className="flex items-center lg:items-start gap-3">
+                  <div
+                    key={f.title}
+                    className="flex items-center lg:items-start gap-3"
+                  >
                     <div className="w-10 h-10 lg:w-11 lg:h-11 rounded-full bg-muted flex items-center justify-center shrink-0 border border-green-100">
                       <f.icon size={20} className="text-[#024420]" />
                     </div>
@@ -74,11 +77,30 @@ export default function Hero() {
 
               {/* CTA Buttons */}
               <div className="flex flex-col sm:flex-row gap-4 mb-10 w-full max-w-[340px] sm:max-w-none justify-center lg:justify-start">
-                <button className="bg-[#024420] text-white text-[14px] font-bold px-8 py-3.5 rounded-lg flex items-center justify-center gap-2 hover:bg-[#035a2b] transition-colors shadow-lg sm:w-auto w-full">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+                <button className="cursor-pointer bg-[#024420] text-white text-[14px] font-bold px-8 py-3.5 rounded-lg flex items-center justify-center gap-2 hover:bg-[#035a2b] transition-colors shadow-lg sm:w-auto w-full">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  >
+                    <rect
+                      x="5"
+                      y="2"
+                      width="14"
+                      height="20"
+                      rx="2"
+                      ry="2"
+                    ></rect>
+                    <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                  </svg>
                   Download App
                 </button>
-                <button className="bg-transparent text-[#024420] text-[14px] font-bold px-8 py-3.5 rounded-lg flex items-center justify-center gap-2 border-2 border-[#024420] hover:bg-[#024420]/5 transition-colors sm:w-auto w-full">
+                <button className="cursor-pointer bg-transparent text-[#024420] text-[14px] font-bold px-8 py-3.5 rounded-lg flex items-center justify-center gap-2 border-2 border-[#024420] hover:bg-[#024420]/5 transition-colors sm:w-auto w-full">
                   <MapPin size={18} />
                   Find Merchants
                 </button>
@@ -98,7 +120,10 @@ export default function Hero() {
                     <svg width="20" height="22" viewBox="0 0 20 22" fill="none">
                       <path d="M1.5 1.5L11 11L1.5 20.5V1.5Z" fill="#4CAF50" />
                       <path d="M1.5 1.5L14 8L11 11L1.5 1.5Z" fill="#F44336" />
-                      <path d="M1.5 20.5L11 11L14 14L1.5 20.5Z" fill="#FFC107" />
+                      <path
+                        d="M1.5 20.5L11 11L14 14L1.5 20.5Z"
+                        fill="#FFC107"
+                      />
                       <path
                         d="M14 8L17 9.5L17 12.5L14 14L11 11L14 8Z"
                         fill="#03A9F4"
@@ -119,7 +144,12 @@ export default function Hero() {
                     href="#"
                     className="inline-flex items-center justify-center gap-2 bg-black text-white px-4 py-2.5 rounded-lg hover:bg-gray-800 transition-colors flex-1 sm:flex-none"
                   >
-                    <svg width="18" height="22" viewBox="0 0 18 22" fill="white">
+                    <svg
+                      width="18"
+                      height="22"
+                      viewBox="0 0 18 22"
+                      fill="white"
+                    >
                       <path d="M14.94 11.68a4.26 4.26 0 0 1 2.03-3.57 4.38 4.38 0 0 0-3.45-1.87c-1.45-.15-2.86.87-3.6.87-.75 0-1.88-.85-3.1-.83a4.57 4.57 0 0 0-3.84 2.35c-1.65 2.86-.42 7.08 1.17 9.4.8 1.14 1.73 2.42 2.96 2.37 1.2-.05 1.65-.76 3.09-.76 1.43 0 1.84.76 3.09.73 1.28-.02 2.09-1.14 2.86-2.3.57-.83 1-1.73 1.28-2.68a4.13 4.13 0 0 1-2.49-3.71ZM12.58 4.38A4.2 4.2 0 0 0 13.55.7a4.28 4.28 0 0 0-2.78 1.44A4.02 4.02 0 0 0 9.79 5.7a3.55 3.55 0 0 0 2.79-1.32Z" />
                     </svg>
                     <div className="text-left">

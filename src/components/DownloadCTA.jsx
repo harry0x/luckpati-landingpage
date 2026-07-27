@@ -53,8 +53,8 @@ export default function DownloadCTA() {
                   <p className="text-[7.5px] uppercase tracking-wide leading-none text-gray-200 mb-[2px]">
                     GET IT ON
                   </p>
-                  <p className="text-[13px] font-medium leading-none">
-                    Google Play
+                  <p className="text-[13px] text-nowrap font-medium leading-none">
+                    Coming Soon
                   </p>
                 </div>
               </a>
@@ -77,8 +77,8 @@ export default function DownloadCTA() {
                   <p className="text-[7.5px] tracking-wide leading-none text-gray-200 mb-[2px]">
                     Download on the
                   </p>
-                  <p className="text-[13px] font-medium leading-none">
-                    App Store
+                  <p className="text-[13px] text-nowrap font-medium leading-none">
+                    Coming Soon
                   </p>
                 </div>
               </a>

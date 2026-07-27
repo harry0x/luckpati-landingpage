@@ -62,7 +62,7 @@ export default function ForMerchants() {
             </ul>
 
             {/* CTA */}
-            <button className="bg-[#024420] text-white text-[13px] font-bold px-6 py-3.5 rounded-xl flex items-center gap-2 hover:bg-[#035a2b] transition-colors shadow-lg">
+            <button className="cursor-pointer bg-[#024420] text-white text-[13px] font-bold px-6 py-3.5 rounded-xl flex items-center gap-2 hover:bg-[#035a2b] transition-colors shadow-lg">
               <svg
                 width="16"
                 height="16"
