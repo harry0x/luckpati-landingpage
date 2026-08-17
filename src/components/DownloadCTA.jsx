@@ -3,16 +3,16 @@ import qrCodeImg from "../assets/qr.png";
 
 export default function DownloadCTA() {
   return (
-    <section className="relative bg-primary overflow-hidden">
+    <section className="relative bg-primary">
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center py-12 lg:py-16">
           {/* Left - Phone Mockup */}
-          <div className="hidden lg:block lg:col-span-4 relative h-[300px]">
-            <div className="absolute -top-20 -bottom-12 left-4 right-0 flex justify-center items-center">
+          <div className="hidden lg:block lg:col-span-4 relative">
+            <div className="flex justify-center items-center -mt-24 -mb-11">
               <img
                 src={footerBanner}
                 alt="Luckpati App"
-                className="w-full max-w-[400px] h-auto object-contain drop-shadow-2xl"
+                className="w-full max-w-[450px] h-auto object-contain drop-shadow-[0_35px_35px_rgba(0,0,0,0.5)] scale-110"
               />
             </div>
           </div>

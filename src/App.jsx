@@ -4,6 +4,7 @@ import WhyChooseUs from './components/WhyChooseUs';
 import HowItWorks from './components/HowItWorks';
 import ForMerchants from './components/ForMerchants';
 import DownloadCTA from './components/DownloadCTA';
+import FAQ from './components/FAQ';
 import Footer from './components/Footer';
 
 function App() {
@@ -14,6 +15,7 @@ function App() {
       <WhyChooseUs />
       <HowItWorks />
       <ForMerchants />
+      <FAQ />
       <DownloadCTA />
       <Footer />
     </div>
