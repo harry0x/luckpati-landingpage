@@ -1,4 +1,5 @@
 import { Download, QrCode, Gift } from "lucide-react";
+import logo from "../assets/L.png";
 
 const steps = [
   {
@@ -75,9 +76,10 @@ export default function HowItWorks() {
                     }`}
                   >
                     {step.accent ? (
-                      <span className="text-white font-extrabold text-2xl bg-accent px-3 py-1 rounded-full italic font-sans">
-                        L
-                      </span>
+                      // <span className="text-white font-extrabold text-2xl bg-accent px-3 py-1 rounded-full italic font-sans">
+                      //   L
+                      // </span>
+                      <img src={logo} alt="" />
                     ) : (
                       <step.icon
                         size={30}
