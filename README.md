@@ -13,6 +13,8 @@
 
 ---
 
+🌐 **Live:** https://harry0x.github.io/luckpati-landingpage/
+
 🔗 **Backend API:** [luckpati](https://github.com/harry0x/luckpati) (Node.js, PostgreSQL, Redis, Firebase)
 
 ## ✨ Sections
@@ -80,6 +82,10 @@ Open http://localhost:5173
 | `npm run build` | Build for production |
 | `npm run preview` | Preview the build |
 | `npm run lint` | Lint with Oxlint |
+
+## 🌐 Deployment
+
+Every push to `main` builds the site and deploys it to **GitHub Pages** through `.github/workflows/deploy.yml` (built with `BASE_PATH=/luckpati-landingpage/`).
 
 ## 👤 Developer
 
